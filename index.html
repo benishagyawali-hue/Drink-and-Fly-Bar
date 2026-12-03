@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drink and Fly Bar | Craft Cocktails & Mocktails - Butwal-11, Devinagar</title>
+    <meta name="description" content="Experience artisanal cocktails, refreshing mocktails, and signature Himalayan mixology at Drink and Fly Bar, Butwal-11, Devinagar, Nepal. Call 9742344217.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cinzel, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0a0b0e',
+                        charcoal: '#12141b',
+                        carddark: '#161922',
+                        amberrich: '#f59e0b',
+                        amberdeep: '#d97706',
+                        esewa: '#60bb46',
+                        esewadark: '#4ca135'
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles for Luxury Aesthetic, Himalayan Motifs & Smooth Animations -->
+    <style>
+        :root {
+            --bg-primary: #0a0b0e;
+            --bg-secondary: #12141b;
+            --gold-accent: #f59e0b;
+            --gold-glow: rgba(245, 158, 11, 0.25);
+            --esewa-green: #60bb46;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: #f3f4f6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Himalayan Mandala / Geometric Lattice Overlay */
+        .himalayan-pattern {
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(245, 158, 11, 0.04) 2px, transparent 0),
+                radial-gradient(circle at 75% 75%, rgba(245, 158, 11, 0.04) 2px, transparent 0),
+                linear-gradient(45deg, rgba(255, 255, 255, 0.015) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.015) 75%, rgba(255, 255, 255, 0.015));
+            background-size: 48px 48px;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-panel {
+            background: rgba(22, 25, 34, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(245, 158, 11, 0.16);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+        }
+
+        .glass-nav {
+            background: rgba(10, 11, 14, 0.85);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.15);
+        }
+
+        /* Gold Shimmer Text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 50%, #b45309 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Ambient Hero Orbs */
+        @keyframes floatGlow {
+            0%, 100% {
+                transform: translateY(0px) scale(1);
+                opacity: 0.35;
+            }
+            50% {
+                transform: translateY(-22px) scale(1.08);
+                opacity: 0.55;
+            }
+        }
+
+        .ambient-orb {
+            animation: floatGlow 8s ease-in-out infinite;
+        }
+
+        .ambient-orb-delayed {
+            animation: floatGlow 10s ease-in-out 3s infinite;
+        }
+
+        /* Drink Card Hover Elevation */
+        .drink-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .drink-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(245, 158, 11, 0.55);
+            box-shadow: 0 24px 48px -12px rgba(245, 158, 11, 0.18);
+        }
+
+        .drink-card img {
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .drink-card:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0b0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #272b38;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d97706;
+        }
+
+        /* Active Filter Button */
+        .filter-btn.active {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #0a0b0e;
+            font-weight: 700;
+            border-color: transparent;
+            box-shadow: 0 8px 20px -4px rgba(245, 158, 11, 0.45);
+        }
+
+        /* Fade In Animation Class */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .reveal-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="himalayan-pattern selection:bg-amber-500 selection:text-obsidian">
+
+    <!-- ==================== AGE VERIFICATION BANNER (DISMISSIBLE) ==================== -->
+    <div id="ageBanner" class="bg-gradient-to-r from-amber-950/90 via-charcoal to-amber-950/90 border-b border-amber-500/20 text-xs text-amber-200/90 py-2 px-4 text-center relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span><i class="fa-solid fa-martini-glass-citrus text-amber-400 mr-1.5"></i> Please drink responsibly. Alcoholic beverages are served strictly to guests aged 18+ in accordance with Nepal regulations. Non-alcoholic Mocktails available for all!</span>
+            <button id="dismissAgeBanner" class="ml-2 underline text-amber-400 hover:text-amber-300 font-semibold cursor-pointer">Got it</button>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-obsidian shadow-lg shadow-amber-500/25 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-wine-glass-empty text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-cinzel font-bold text-lg sm:text-xl tracking-wider text-white block leading-tight">
+                            DRINK <span class="text-amber-400">&amp;</span> FLY
+                        </span>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-amber-400/80 block">Butwal Lounge &amp; Bar</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                    <a href="#home" class="hover:text-amber-400 transition-colors">Home</a>
+                    <a href="#menu" class="hover:text-amber-400 transition-colors">Signature Menu</a>
+                    <a href="#mixology" class="hover:text-amber-400 transition-colors">Nepali Mixology</a>
+                    <a href="#esewa-pay" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-esewa animate-pulse"></span> eSewa Pay
+                    </a>
+                    <a href="#contact" class="hover:text-amber-400 transition-colors">Reserve &amp; Location</a>
+                </nav>
+
+                <!-- Action Buttons: Order Cart & Reserve CTA -->
+                <div class="flex items-center gap-3">
+                    <!-- Table Order Drawer Trigger -->
+                    <button id="openCartBtn" class="relative p-3 rounded-xl bg-carddark border border-amber-500/25 text-amber-400 hover:bg-amber-500/10 transition-all cursor-pointer" aria-label="View Table Order">
+                        <i class="fa-solid fa-receipt text-lg"></i>
+                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-amber-500 text-obsidian text-xs font-bold flex items-center justify-center shadow">0</span>
+                    </button>
+
+                    <!-- Quick Call / Book CTA -->
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 text-obsidian font-bold text-sm hover:from-amber-400 hover:to-amber-500 transition-all shadow-lg shadow-amber-500/20">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>Book Table</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" class="md:hidden p-3 rounded-xl bg-carddark border border-gray-800 text-gray-200 hover:text-amber-400 cursor-pointer" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden bg-charcoal/95 border-b border-amber-500/20 px-4 pt-2 pb-6 space-y-3">
+            <a href="#home" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-gray-200 hover:bg-amber-500/10 hover:text-amber-400">Home</a>
+            <a href="#menu" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-gray-200 hover:bg-amber-500/10 hover:text-amber-400">Cocktails &amp; Mocktails Menu</a>
+            <a href="#mixology" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-gray-200 hover:bg-amber-500/10 hover:text-amber-400">Nepali Botanicals &amp; Quiz</a>
+            <a href="#esewa-pay" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-esewa font-medium hover:bg-esewa/10">eSewa QR Instant Payment</a>
+            <a href="#contact" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-gray-200 hover:bg-amber-500/10 hover:text-amber-400">Book Table &amp; Contact</a>
+            <div class="pt-2 border-t border-gray-800 flex items-center justify-between text-xs text-gray-400 px-3">
+                <span><i class="fa-solid fa-location-dot text-amber-400 mr-1"></i> Butwal-11, Devinagar</span>
+                <a href="tel:+9779742344217" class="text-amber-400 font-semibold"><i class="fa-solid fa-phone mr-1"></i> 9742344217</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-[90vh] flex items-center pt-10 pb-20 overflow-hidden">
+        <!-- Ambient Radial Glows -->
+        <div class="absolute top-16 -left-24 w-96 h-96 bg-amber-500/20 rounded-full blur-[130px] ambient-orb pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-24 w-[28rem] h-[28rem] bg-amber-700/20 rounded-full blur-[140px] ambient-orb-delayed pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Copy Column -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel text-xs sm:text-sm font-medium text-amber-300">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                        <span>Premier Craft Lounge &bull; Butwal-11, Devinagar, Nepal</span>
+                    </div>
+
+                    <h1 class="font-cinzel text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.12] text-white">
+                        Elevate Your Spirit at <br>
+                        <span class="gold-gradient-text">Drink and Fly Bar</span>
+                    </h1>
+
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Where international mixology meets Himalayan soul. Indulge in handcrafted classic cocktails, layered shooters, and refreshing botanical mocktails curated for unforgettable nights in Butwal.
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 text-obsidian font-bold text-base hover:from-amber-400 hover:to-amber-500 transition-all shadow-xl shadow-amber-500/25 flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-martini-glass"></i>
+                            <span>Explore Drink Menu</span>
+                        </a>
+                        <a href="#esewa-pay" class="w-full sm:w-auto px-8 py-4 rounded-2xl glass-panel text-white font-semibold text-base hover:border-esewa/60 hover:text-esewa transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-qrcode text-esewa"></i>
+                            <span>Quick Pay via eSewa</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Info Strip -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-800/80 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-amber-400 font-cinzel font-bold text-xl sm:text-2xl">12+</p>
+                            <p class="text-xs text-gray-400">Signature Elixirs</p>
+                        </div>
+                        <div>
+                            <p class="text-amber-400 font-cinzel font-bold text-xl sm:text-2xl">4 PM–11 PM</p>
+                            <p class="text-xs text-gray-400">Daily Lounge Hours</p>
+                        </div>
+                        <div>
+                            <p class="text-amber-400 font-cinzel font-bold text-xl sm:text-2xl">100%</p>
+                            <p class="text-xs text-gray-400">Fresh Nepali Herbs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Decorative Border Frame -->
+                        <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-amber-500/30 via-transparent to-amber-400/20 blur-md"></div>
+                        <div class="relative glass-panel rounded-3xl overflow-hidden p-4 border border-amber-500/30">
+                            <div class="relative rounded-2xl overflow-hidden h-[420px]">
+                                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80" 
+                                     onerror="this.onerror=null;this.src='https://placehold.co/600x800/12141b/f59e0b?text=Drink+and+Fly+Signature+Cocktail';"
+                                     alt="Signature Smoked Cocktail at Drink and Fly Bar" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+
+                                <!-- Floating Badge Top -->
+                                <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-md border border-amber-500/30 text-xs font-semibold text-amber-400 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-fire-flame-curved"></i> Bartender's Choice
+                                </div>
+
+                                <!-- Floating Bottom Info -->
+                                <div class="absolute bottom-4 left-4 right-4 glass-panel rounded-2xl p-4">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <p class="text-xs text-amber-400 uppercase tracking-wider font-semibold">Happy Hour 5 PM - 7 PM</p>
+                                            <h3 class="font-playfair text-lg font-bold text-white">Buy 2 Cocktails, Get 1 Mocktail Free</h3>
+                                        </div>
+                                        <a href="#menu" class="w-10 h-10 rounded-xl bg-amber-500 text-obsidian flex items-center justify-center hover:bg-amber-400 transition-colors shrink-0">
+                                            <i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE DRINKS MENU SECTION ==================== -->
+    <section id="menu" class="py-20 relative border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal-item">
+                <span class="text-amber-400 text-xs font-bold uppercase tracking-[0.25em]">Curated Pour List</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                    Cocktails, Mocktails &amp; Shooters
+                </h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Every drink is crafted to order using premium spirits, freshly squeezed Terai citrus, Himalayan mint, and house-made syrups. Tap <span class="text-amber-400 font-medium">+ Add to Order</span> to build your table tab.
+                </p>
+            </div>
+
+            <!-- Filter Tabs & Live Search Controls -->
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 glass-panel p-4 rounded-2xl">
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap items-center justify-center gap-2 w-full md:w-auto" id="categoryFilters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl border border-gray-700 text-xs sm:text-sm font-medium text-gray-200 hover:border-amber-500/50 transition-all cursor-pointer">
+                        All Drinks (12)
+                    </button>
+                    <button data-filter="cocktail" class="filter-btn px-4 py-2.5 rounded-xl border border-gray-700 text-xs sm:text-sm font-medium text-gray-200 hover:border-amber-500/50 transition-all cursor-pointer">
+                        <i class="fa-solid fa-martini-glass-citrus mr-1 text-amber-400"></i> Classic Cocktails
+                    </button>
+                    <button data-filter="mocktail" class="filter-btn px-4 py-2.5 rounded-xl border border-gray-700 text-xs sm:text-sm font-medium text-gray-200 hover:border-amber-500/50 transition-all cursor-pointer">
+                        <i class="fa-solid fa-leaf mr-1 text-emerald-400"></i> Zero-Proof Mocktails
+                    </button>
+                    <button data-filter="shooter" class="filter-btn px-4 py-2.5 rounded-xl border border-gray-700 text-xs sm:text-sm font-medium text-gray-200 hover:border-amber-500/50 transition-all cursor-pointer">
+                        <i class="fa-solid fa-fire mr-1 text-rose-400"></i> Layered Shooters
+                    </button>
+                </div>
+
+                <!-- Live Search Input -->
+                <div class="relative w-full md:w-72">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm"></i>
+                    <input type="text" id="menuSearchInput" placeholder="Search Mojito, B-57, Sour..." 
+                           class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-obsidian/90 border border-gray-700 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-amber-500 transition-colors">
+                </div>
+            </div>
+
+            <!-- Drinks Grid Container (Populated dynamically via jQuery) -->
+            <div id="drinksGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Cards injected by JS/jQuery -->
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="noDrinksFound" class="hidden text-center py-16 glass-panel rounded-3xl mt-6">
+                <i class="fa-solid fa-wine-glass-crack text-4xl text-amber-500/60 mb-3"></i>
+                <h3 class="font-cinzel text-xl font-bold text-white">No matching drinks found</h3>
+                <p class="text-gray-400 text-sm mt-1">Try searching for Mojito, Bloody Mary, Blue Lagoon, Margarita, or reset filters.</p>
+                <button id="resetSearchBtn" class="mt-4 px-5 py-2 rounded-xl bg-amber-500 text-obsidian font-semibold text-sm cursor-pointer">Show All Drinks</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NEPALI MIXOLOGY & INTERACTIVE DRINK QUIZ ==================== -->
+    <section id="mixology" class="py-20 bg-charcoal/50 border-t border-b border-gray-900 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Column: Nepali Craft Story -->
+                <div class="lg:col-span-6 space-y-6 reveal-item">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-[0.25em]">Himalayan Craftsmanship</span>
+                    <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-white leading-tight">
+                        Infused with the Spirit of <span class="text-amber-400">Nepal</span>
+                    </h2>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        At <strong class="text-white">Drink and Fly Bar</strong> in Devinagar, we elevate timeless global recipes with local Nepali botanicals. From aromatic Sichuan pepper (<em class="text-amber-300">Timur</em>) rims on our Margaritas to crisp Mustang apple reductions and fresh garden mint from Rupandehi farms, every sip tells a local story.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="glass-panel p-4 rounded-2xl flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-mortar-pestle"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">House-Infused Syrups</h4>
+                                <p class="text-xs text-gray-400 mt-1">Spiced ginger, roasted cumin, and Himalayan honey infusions prepared daily.</p>
+                            </div>
+                        </div>
+                        <div class="glass-panel p-4 rounded-2xl flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Artisanal Mocktails</h4>
+                                <p class="text-xs text-gray-400 mt-1">Zero-alcohol creations crafted with equal complexity for non-drinkers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive jQuery "Find Your Perfect Pour" Recommender -->
+                <div class="lg:col-span-6 reveal-item">
+                    <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-amber-500/30 relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <span class="text-xs uppercase tracking-widest text-amber-400 font-bold">Interactive Bartender</span>
+                                <h3 class="font-cinzel text-2xl font-bold text-white mt-1">Find Your Vibe Pour</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400">
+                                <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-gray-300 mb-5">Select your mood tonight and our digital mixologist will recommend your ideal drink:</p>
+
+                        <!-- Mood Selection Buttons -->
+                        <div class="grid grid-cols-2 gap-3 mb-6" id="moodSelector">
+                            <button data-mood="refreshing" class="mood-btn p-3.5 rounded-2xl bg-obsidian/80 border border-gray-700 hover:border-amber-400 text-left transition-all cursor-pointer">
+                                <span class="text-lg block mb-1">🌿</span>
+                                <span class="font-bold text-white text-sm block">Fresh &amp; Zesty</span>
+                                <span class="text-xs text-gray-400">Minty, citrus, cooling</span>
+                            </button>
+                            <button data-mood="party" class="mood-btn p-3.5 rounded-2xl bg-obsidian/80 border border-gray-700 hover:border-amber-400 text-left transition-all cursor-pointer">
+                                <span class="text-lg block mb-1">🔥</span>
+                                <span class="font-bold text-white text-sm block">Bold &amp; High Energy</span>
+                                <span class="text-xs text-gray-400">Party shooters &amp; kicks</span>
+                            </button>
+                            <button data-mood="tropical" class="mood-btn p-3.5 rounded-2xl bg-obsidian/80 border border-gray-700 hover:border-amber-400 text-left transition-all cursor-pointer">
+                                <span class="text-lg block mb-1">🌅</span>
+                                <span class="font-bold text-white text-sm block">Fruity &amp; Sunset</span>
+                                <span class="text-xs text-gray-400">Sweet, vibrant, tropical</span>
+                            </button>
+                            <button data-mood="classic" class="mood-btn p-3.5 rounded-2xl bg-obsidian/80 border border-gray-700 hover:border-amber-400 text-left transition-all cursor-pointer">
+                                <span class="text-lg block mb-1">🥃</span>
+                                <span class="font-bold text-white text-sm block">Smooth &amp; Classic</span>
+                                <span class="text-xs text-gray-400">Rich spirit-forward</span>
+                            </button>
+                        </div>
+
+                        <!-- Recommendation Result Box -->
+                        <div id="quizResultBox" class="p-4 rounded-2xl bg-gradient-to-r from-amber-500/15 to-charcoal border border-amber-500/30 flex items-center justify-between gap-4">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-amber-400 font-bold">Tap a mood above</span>
+                                <h4 id="recDrinkName" class="font-playfair text-lg font-bold text-white">Classic Mint Mojito</h4>
+                                <p id="recDrinkDesc" class="text-xs text-gray-300 mt-0.5">Crushed garden mint, fresh lime, white rum &amp; sparkling soda.</p>
+                            </div>
+                            <button id="addRecToCartBtn" data-id="1" class="px-4 py-2.5 rounded-xl bg-amber-500 text-obsidian font-bold text-xs hover:bg-amber-400 transition-colors shrink-0 cursor-pointer">
+                                + Add Rs. 550
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ESEWA QR PAYMENT & TABLE TAB SECTION ==================== -->
+    <section id="esewa-pay" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-item">
+                <span class="text-esewa text-xs font-bold uppercase tracking-[0.25em]">Seamless Digital Settlement</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                    Instant Payment via <span class="text-esewa">eSewa QR</span>
+                </h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Review your selected drinks, enter your table number at Drink and Fly Bar, and scan our official eSewa QR code for contactless checkout.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Column: Live Interactive Order Summary -->
+                <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 reveal-item">
+                    <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-gray-800">
+                        <div>
+                            <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-white">Your Table Order Summary</h3>
+                            <p class="text-xs text-gray-400 mt-0.5">All prices in Nepalese Rupees (NPR)</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <label for="tableNumberInput" class="text-xs text-gray-300 font-medium">Table #:</label>
+                            <select id="tableNumberInput" class="bg-obsidian border border-gray-700 rounded-xl px-3 py-2 text-sm text-amber-400 font-bold focus:outline-none focus:border-amber-500">
+                                <option value="Table 01 (Lounge)">Table 01 (Lounge)</option>
+                                <option value="Table 02 (Window)">Table 02 (Window)</option>
+                                <option value="Table 03 (Bar Counter)">Table 03 (Bar Counter)</option>
+                                <option value="Table 04 (VIP Booth)">Table 04 (VIP Booth)</option>
+                                <option value="Table 05 (Rooftop)">Table 05 (Rooftop)</option>
+                                <option value="Takeaway / Pre-Order">Takeaway / Pre-Order</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Cart Items List -->
+                    <div id="inlineCartItems" class="divide-y divide-gray-800/80 my-4 max-h-80 overflow-y-auto pr-1">
+                        <!-- Dynamically populated by jQuery -->
+                    </div>
+
+                    <!-- Totals Breakdown -->
+                    <div class="bg-obsidian/80 rounded-2xl p-5 border border-gray-800 space-y-2.5 mt-4">
+                        <div class="flex justify-between text-sm text-gray-400">
+                            <span>Subtotal</span>
+                            <span id="summarySubtotal">Rs. 0</span>
+                        </div>
+                        <div class="flex justify-between text-sm text-gray-400">
+                            <span>Lounge Service Charge (0% - Special Offer)</span>
+                            <span class="text-emerald-400">Rs. 0</span>
+                        </div>
+                        <div class="flex justify-between text-lg font-bold text-white pt-2.5 border-t border-gray-800">
+                            <span>Total Payable Amount</span>
+                            <span id="summaryTotal" class="text-amber-400 font-cinzel text-xl">Rs. 0</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+                        <button id="clearCartBtn" class="text-xs text-gray-400 hover:text-rose-400 transition-colors cursor-pointer">
+                            <i class="fa-solid fa-trash-can mr-1"></i> Clear Order
+                        </button>
+                        <a href="#menu" class="text-xs text-amber-400 hover:underline font-medium">
+                            <i class="fa-solid fa-plus mr-1"></i> Add More Drinks from Menu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Official-Style eSewa QR Code Card -->
+                <div class="lg:col-span-5 reveal-item">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-esewa/40 bg-[#111914]">
+                        <!-- eSewa Top Brand Header -->
+                        <div class="bg-gradient-to-r from-esewa to-esewadark px-6 py-4 flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-9 h-9 rounded-xl bg-white text-esewa font-extrabold flex items-center justify-center text-lg shadow">
+                                    e
+                                </div>
+                                <div>
+                                    <span class="text-white font-bold text-lg tracking-tight block leading-none">eSewa</span>
+                                    <span class="text-white/90 text-[10px] uppercase tracking-wider">Accepted Here &bull; Fonepay</span>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-black/20 text-white text-xs font-semibold">
+                                Verified Merchant
+                            </span>
+                        </div>
+
+                        <!-- QR Code Display Area -->
+                        <div class="p-6 sm:p-8 text-center space-y-5">
+                            <div>
+                                <p class="text-xs text-gray-400 uppercase tracking-widest">Scan &amp; Pay To</p>
+                                <h3 class="font-cinzel text-xl font-bold text-white mt-0.5">DRINK AND FLY BAR</h3>
+                                <p class="text-xs text-esewa font-medium mt-0.5">Butwal-11, Devinagar &bull; ID: 9742344217</p>
+                            </div>
+
+                            <!-- Crisp Custom SVG QR Code Matrix with eSewa Center Emblem -->
+                            <div class="relative mx-auto w-56 h-56 bg-white p-3.5 rounded-2xl shadow-lg shadow-esewa/20 flex items-center justify-center">
+                                <svg viewBox="0 0 210 210" class="w-full h-full" role="img" aria-label="eSewa QR Code for Drink and Fly Bar 9742344217">
+                                    <!-- White Background -->
+                                    <rect width="210" height="210" fill="#ffffff"/>
+                                    <!-- Top-Left Finder Pattern -->
+                                    <rect x="10" y="10" width="50" height="50" fill="none" stroke="#0a0b0e" stroke-width="7"/>
+                                    <rect x="23" y="23" width="24" height="24" fill="#0a0b0e"/>
+                                    <!-- Top-Right Finder Pattern -->
+                                    <rect x="150" y="10" width="50" height="50" fill="none" stroke="#0a0b0e" stroke-width="7"/>
+                                    <rect x="163" y="23" width="24" height="24" fill="#0a0b0e"/>
+                                    <!-- Bottom-Left Finder Pattern -->
+                                    <rect x="10" y="150" width="50" height="50" fill="none" stroke="#0a0b0e" stroke-width="7"/>
+                                    <rect x="23" y="163" width="24" height="24" fill="#0a0b0e"/>
+                                    <!-- Deterministic QR Data Modules -->
+                                    <g fill="#0a0b0e">
+                                        <rect x="72" y="12" width="8" height="8"/><rect x="88" y="12" width="16" height="8"/><rect x="120" y="12" width="8" height="8"/><rect x="136" y="12" width="8" height="8"/>
+                                        <rect x="72" y="28" width="16" height="8"/><rect x="104" y="28" width="8" height="8"/><rect x="128" y="28" width="16" height="8"/>
+                                        <rect x="80" y="44" width="8" height="8"/><rect x="96" y="44" width="24" height="8"/><rect x="136" y="44" width="8" height="8"/>
+                                        <rect x="12" y="72" width="16" height="8"/><rect x="44" y="72" width="8" height="8"/><rect x="68" y="72" width="16" height="8"/><rect x="132" y="72" width="8" height="8"/><rect x="156" y="72" width="16" height="8"/><rect x="188" y="72" width="12" height="8"/>
+                                        <rect x="20" y="88" width="8" height="8"/><rect x="36" y="88" width="24" height="8"/><rect x="140" y="88" width="16" height="8"/><rect x="172" y="88" width="8" height="8"/><rect x="192" y="88" width="8" height="8"/>
+                                        <rect x="12" y="104" width="8" height="8"/><rect x="28" y="104" width="16" height="8"/><rect x="52" y="104" width="16" height="8"/><rect x="140" y="104" width="8" height="8"/><rect x="164" y="104" width="24" height="8"/>
+                                        <rect x="20" y="120" width="24" height="8"/><rect x="56" y="120" width="8" height="8"/><rect x="148" y="120" width="16" height="8"/><rect x="180" y="120" width="20" height="8"/>
+                                        <rect x="12" y="136" width="12" height="8"/><rect x="40" y="136" width="16" height="8"/><rect x="72" y="136" width="8" height="8"/><rect x="132" y="136" width="24" height="8"/><rect x="172" y="136" width="12" height="8"/>
+                                        <rect x="72" y="152" width="24" height="8"/><rect x="108" y="152" width="16" height="8"/><rect x="140" y="152" width="8" height="8"/><rect x="160" y="152" width="20" height="8"/><rect x="190" y="152" width="10" height="8"/>
+                                        <rect x="80" y="168" width="8" height="8"/><rect x="100" y="168" width="8" height="8"/><rect x="124" y="168" width="24" height="8"/><rect x="164" y="168" width="8" height="8"/><rect x="184" y="168" width="16" height="8"/>
+                                        <rect x="72" y="186" width="16" height="12"/><rect x="104" y="186" width="24" height="12"/><rect x="140" y="186" width="16" height="12"/><rect x="172" y="186" width="28" height="12"/>
+                                    </g>
+                                    <!-- Center eSewa Emblem -->
+                                    <rect x="79" y="79" width="52" height="52" rx="12" fill="#60bb46"/>
+                                    <text x="105" y="114" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="30">e</text>
+                                </svg>
+                            </div>
+
+                            <!-- Dynamic Amount & Copy ID Helper -->
+                            <div class="bg-black/40 rounded-2xl p-4 border border-esewa/25">
+                                <div class="flex items-center justify-between text-xs text-gray-400 mb-1">
+                                    <span>Amount to Enter in eSewa:</span>
+                                    <span id="qrTableLabel" class="text-amber-400 font-semibold">Table 01 (Lounge)</span>
+                                </div>
+                                <div class="text-2xl font-cinzel font-extrabold text-esewa" id="qrPayAmount">Rs. 0</div>
+                                <div class="mt-3 pt-3 border-t border-gray-800 flex items-center justify-between">
+                                    <span class="text-xs text-gray-300">eSewa ID: <strong class="text-white" id="esewaNumberText">9742344217</strong></span>
+                                    <button id="copyEsewaBtn" class="px-3 py-1.5 rounded-lg bg-esewa/20 text-esewa hover:bg-esewa hover:text-white text-xs font-semibold transition-all cursor-pointer">
+                                        <i class="fa-regular fa-copy mr-1"></i> Copy ID
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Confirm Payment Simulation Button -->
+                            <button id="confirmPaymentBtn" class="w-full py-3.5 rounded-2xl bg-esewa hover:bg-esewadark text-white font-bold text-sm shadow-lg shadow-esewa/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>I Have Paid via eSewa &mdash; Generate Receipt</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESERVATION & CONTACT LOCATION SECTION ==================== -->
+    <section id="contact" class="py-20 bg-charcoal/60 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Left Column: Location Details & Contact Cards -->
+                <div class="lg:col-span-5 space-y-6 reveal-item">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-[0.25em]">Visit Us Tonight</span>
+                    <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-white">
+                        Find <span class="text-amber-400">Drink and Fly Bar</span> in Butwal
+                    </h2>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Conveniently located in the vibrant heart of Devinagar, Butwal-11. Drop by for evening sundowners, weekend live acoustic sessions, or private celebrations.
+                    </p>
+
+                    <!-- Contact Info Cards -->
+                    <div class="space-y-4">
+                        <!-- Address -->
+                        <div class="glass-panel p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Bar Address</h4>
+                                <p class="text-sm text-gray-300 mt-0.5">Butwal-11, Devinagar, Rupandehi, Lumbini Province, Nepal</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone & WhatsApp -->
+                        <div class="glass-panel p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone-volume text-lg"></i>
+                            </div>
+                            <div class="w-full">
+                                <h4 class="font-bold text-white text-sm">Direct Reservation &amp; Inquiries</h4>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mt-1">
+                                    <a href="tel:+9779742344217" class="text-amber-400 font-bold text-base hover:underline">
+                                        +977 9742344217
+                                    </a>
+                                    <a href="https://wa.me/9779742344217?text=Hello%20Drink%20and%20Fly%20Bar%20Butwal,%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer"
+                                       class="px-3 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 text-xs font-semibold hover:bg-emerald-500 hover:text-obsidian transition-colors">
+                                        <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp Us
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="glass-panel p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Opening Hours</h4>
+                                <p class="text-sm text-gray-300 mt-0.5">Sun – Thu: 4:00 PM – 11:00 PM</p>
+                                <p class="text-sm text-amber-300">Fri – Sat (Live Music Nights): 4:00 PM – 12:00 AM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stylized Map Visual Card -->
+                    <div class="glass-panel rounded-2xl p-4 border border-amber-500/20">
+                        <div class="relative rounded-xl overflow-hidden h-44 bg-obsidian flex items-center justify-center">
+                            <iframe 
+                                title="Drink and Fly Bar Devinagar Butwal Map"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=83.4450%2C27.6750%2C83.4850%2C27.7050&amp;layer=mapnik&amp;marker=27.6900%2C83.4650" 
+                                class="w-full h-full border-0 opacity-80 contrast-125"
+                                loading="lazy">
+                            </iframe>
+                            <div class="absolute bottom-2 left-2 right-2 bg-obsidian/90 backdrop-blur-md px-3 py-2 rounded-lg border border-amber-500/30 flex items-center justify-between text-xs">
+                                <span class="text-white font-semibold"><i class="fa-solid fa-map-pin text-amber-400 mr-1.5"></i> Devinagar Chowk, Butwal-11</span>
+                                <a href="https://maps.google.com/?q=Devinagar+Butwal+11+Nepal" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-semibold">Open Maps &nearr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Table Reservation Form -->
+                <div class="lg:col-span-7 reveal-item">
+                    <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-amber-500/25">
+                        <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white">Reserve Your VIP Table</h3>
+                        <p class="text-gray-400 text-sm mt-1 mb-6">Book ahead to guarantee prime lounge seating at Butwal-11, Devinagar.</p>
+
+                        <form id="reservationForm" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="guestName" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Full Name *</label>
+                                    <input type="text" id="guestName" required placeholder="e.g., Aarav Sharma"
+                                           class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="guestPhone" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Phone / WhatsApp *</label>
+                                    <input type="tel" id="guestPhone" required placeholder="e.g., 98XXXXXXXX"
+                                           class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                                <div>
+                                    <label for="resDate" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Date *</label>
+                                    <input type="date" id="resDate" required
+                                           class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="resTime" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Time *</label>
+                                    <select id="resTime" class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                        <option value="5:00 PM (Happy Hour)">5:00 PM (Happy Hour)</option>
+                                        <option value="6:30 PM">6:30 PM</option>
+                                        <option value="7:30 PM" selected>7:30 PM (Prime Lounge)</option>
+                                        <option value="8:30 PM">8:30 PM</option>
+                                        <option value="9:30 PM">9:30 PM</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="resGuests" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Guests *</label>
+                                    <select id="resGuests" class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                        <option value="2 Guests">2 Guests</option>
+                                        <option value="4 Guests" selected>4 Guests</option>
+                                        <option value="6 Guests">6 Guests</option>
+                                        <option value="8+ VIP Group">8+ VIP Group</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="resNotes" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Occasion or Drink Preference (Optional)</label>
+                                <textarea id="resNotes" rows="3" placeholder="Birthday celebration, rooftop seating, or pre-ordering a round of Mojitos & Whiskey Sours..."
+                                          class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-amber-500"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 text-obsidian font-bold text-base hover:from-amber-400 hover:to-amber-500 transition-all shadow-xl shadow-amber-500/20 cursor-pointer flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-champagne-glasses"></i>
+                                <span>Confirm Table Reservation</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-obsidian border-t border-gray-900 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-gray-900">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500 text-obsidian flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-wine-glass-empty"></i>
+                        </div>
+                        <span class="font-cinzel font-bold text-xl text-white">DRINK <span class="text-amber-400">&amp;</span> FLY BAR</span>
+                    </div>
+                    <p class="text-gray-400 text-sm max-w-md leading-relaxed">
+                        Butwal's destination for artisanal cocktails, zero-proof mocktails, and elevated nightlife. Located at Butwal-11, Devinagar, Nepal.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-carddark border border-gray-800 flex items-center justify-center text-gray-300 hover:text-amber-400 hover:border-amber-500/40 transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#contact" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-carddark border border-gray-800 flex items-center justify-center text-gray-300 hover:text-amber-400 hover:border-amber-500/40 transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/9779742344217" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-carddark border border-gray-800 flex items-center justify-center text-gray-300 hover:text-esewa hover:border-esewa/40 transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-cinzel font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#menu" class="hover:text-amber-400 transition-colors">Cocktails &amp; Mocktails</a></li>
+                        <li><a href="#mixology" class="hover:text-amber-400 transition-colors">Vibe Recommender</a></li>
+                        <li><a href="#esewa-pay" class="hover:text-esewa transition-colors">eSewa QR Checkout</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-cinzel font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Info</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><i class="fa-solid fa-location-dot text-amber-400 mr-2"></i> Butwal-11, Devinagar, Nepal</li>
+                        <li><i class="fa-solid fa-phone text-amber-400 mr-2"></i> <a href="tel:+9779742344217" class="hover:text-white">9742344217</a></li>
+                        <li><i class="fa-solid fa-wallet text-esewa mr-2"></i> eSewa ID: 9742344217</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>&copy; 2026 Drink and Fly Bar, Butwal-11, Devinagar. All rights reserved.</p>
+                <p>Enjoy Responsibly &bull; 18+ Only for Spirits</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SLIDE-OVER ORDER CART DRAWER ==================== -->
+    <div id="cartDrawerOverlay" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-charcoal border-l border-amber-500/25 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-6 border-b border-gray-800 flex items-center justify-between">
+            <div>
+                <h3 class="font-cinzel text-xl font-bold text-white">Table Order Tab</h3>
+                <p class="text-xs text-amber-400">Drink and Fly Bar &bull; Devinagar</p>
+            </div>
+            <button id="closeCartBtn" class="w-10 h-10 rounded-xl bg-obsidian text-gray-400 hover:text-white flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <div id="drawerCartItems" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Populated via jQuery -->
+        </div>
+
+        <div class="p-6 border-t border-gray-800 bg-obsidian/90 space-y-4">
+            <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-400">Grand Total (NPR)</span>
+                <span id="drawerTotal" class="font-cinzel text-2xl font-bold text-amber-400">Rs. 0</span>
+            </div>
+            <a href="#esewa-pay" id="proceedToEsewaBtn" class="w-full py-3.5 rounded-2xl bg-esewa hover:bg-esewadark text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-esewa/20 transition-all">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>Proceed to eSewa QR Payment</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- ==================== CONFIRMATION / RECEIPT MODAL ==================== -->
+    <div id="customModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+        <div class="glass-panel rounded-3xl max-w-md w-full p-6 sm:p-8 border border-amber-500/40 text-center space-y-5 relative">
+            <div id="modalIconWrap" class="w-16 h-16 rounded-2xl bg-esewa/20 text-esewa mx-auto flex items-center justify-center text-3xl">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+                <h3 id="modalTitle" class="font-cinzel text-2xl font-bold text-white">Payment Verified!</h3>
+                <p id="modalSubtitle" class="text-xs text-amber-400 mt-1">Drink and Fly Bar &bull; Butwal-11, Devinagar</p>
+            </div>
+            <div id="modalBody" class="bg-obsidian/90 rounded-2xl p-4 text-left text-xs text-gray-300 space-y-2 border border-gray-800">
+                <!-- Dynamic Receipt / Booking Details -->
+            </div>
+            <button id="closeModalBtn" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-obsidian font-bold text-sm cursor-pointer">
+                Done &amp; Continue
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toastNotification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform translate-y-4">
+        <div class="px-5 py-3 rounded-2xl bg-charcoal border border-amber-500/50 shadow-2xl flex items-center gap-3 text-sm text-white">
+            <i class="fa-solid fa-martini-glass-citrus text-amber-400"></i>
+            <span id="toastMessage">Added to your table order!</span>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT & JQUERY APPLICATION LOGIC ==================== -->
+    <script>
+        $(document).ready(function () {
+            // 1. COMPLETE DRINKS CATALOG (All requested drinks + Nepali craft mocktails/cocktails)
+            const drinksMenu = [
+                {
+                    id: 1,
+                    name: "Classic Mint Mojito",
+                    category: "cocktail",
+                    badge: "Cocktail • Rum",
+                    price: 550,
+                    mood: "refreshing",
+                    ingredients: "White rum, fresh Rupandehi garden mint, crushed lime, cane sugar & chilled club soda.",
+                    image: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 2,
+                    name: "Virgin Himalayan Mojito",
+                    category: "mocktail",
+                    badge: "Mocktail • 0% ABV",
+                    price: 350,
+                    mood: "refreshing",
+                    ingredients: "Zero-proof refresher with muddled Nepali mint, Terai lime wedges, honey syrup & sparkling water.",
+                    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 3,
+                    name: "Spiced Bloody Mary",
+                    category: "cocktail",
+                    badge: "Cocktail • Vodka",
+                    price: 600,
+                    mood: "classic",
+                    ingredients: "Premium vodka, rich tomato juice, Worcestershire, Tabasco, lemon & a Himalayan Timur-salt rim.",
+                    image: "https://images.unsplash.com/photo-1541546006121-5c3bc5e8c7b9?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 4,
+                    name: "Electric Blue Lagoon",
+                    category: "cocktail",
+                    badge: "Cocktail • Vodka",
+                    price: 580,
+                    mood: "tropical",
+                    ingredients: "Crisp vodka, vibrant Blue Curaçao, freshly squeezed lemonade & a maraschino cherry garnish.",
+                    image: "https://images.unsplash.com/photo-1560512823-829485b8bf24?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 5,
+                    name: "Blue Lagoon Mocktail",
+                    category: "mocktail",
+                    badge: "Mocktail • 0% ABV",
+                    price: 360,
+                    mood: "tropical",
+                    ingredients: "Non-alcoholic blue curaçao essence, zesty lemon-lime fizz, crushed ice & mint sprig.",
+                    image: "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 6,
+                    name: "Sex on the Beach",
+                    category: "cocktail",
+                    badge: "Cocktail • Vodka",
+                    price: 650,
+                    mood: "tropical",
+                    ingredients: "Vodka, velvety peach schnapps, tangy cranberry juice & fresh-pressed orange juice.",
+                    image: "https://images.unsplash.com/photo-1587223962930-cb7f31384c19?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 7,
+                    name: "Copper Moscow Mule",
+                    category: "cocktail",
+                    badge: "Cocktail • Vodka",
+                    price: 620,
+                    mood: "refreshing",
+                    ingredients: "Chilled vodka, house-brewed spicy ginger beer & fresh lime served in a frosty copper mug.",
+                    image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 8,
+                    name: "Classic Lime Margarita",
+                    category: "cocktail",
+                    badge: "Cocktail • Tequila",
+                    price: 650,
+                    mood: "classic",
+                    ingredients: "Silver tequila, triple sec & fresh lime juice shaken cold with a salted glass rim.",
+                    image: "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 9,
+                    name: "B-57 Layered Shooter",
+                    category: "shooter",
+                    badge: "Shooter • Layered",
+                    price: 450,
+                    mood: "party",
+                    ingredients: "Precision-layered coffee liqueur, Irish cream & aromatic sambuca/triple sec party shot.",
+                    image: "https://images.unsplash.com/photo-1514361892635-6b07e31e75f9?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 10,
+                    name: "Brain Damage Shooter",
+                    category: "shooter",
+                    badge: "Shooter • Signature",
+                    price: 480,
+                    mood: "party",
+                    ingredients: "Peach schnapps, chilled Irish cream swirls & a dramatic drop of crimson grenadine.",
+                    image: "https://images.unsplash.com/photo-1575023782549-62ca0d244b39?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 11,
+                    name: "Velvet Whiskey Sour",
+                    category: "cocktail",
+                    badge: "Cocktail • Bourbon",
+                    price: 680,
+                    mood: "classic",
+                    ingredients: "Aged bourbon whiskey, fresh lemon juice, simple syrup & silky aromatic bitters foam.",
+                    image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=700&q=80"
+                },
+                {
+                    id: 12,
+                    name: "Tequila Sunrise",
+                    category: "cocktail",
+                    badge: "Cocktail • Tequila",
+                    price: 620,
+                    mood: "tropical",
+                    ingredients: "Gold tequila, sweet orange juice & slow-sinking grenadine creating a Himalayan dawn gradient.",
+                    image: "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=700&q=80"
+                }
+            ];
+
+            // 2. APPLICATION STATE (Pre-seeded with 2 popular items so eSewa QR demo is immediately lively)
+            let cart = [
+                { id: 1, qty: 1 },
+                { id: 11, qty: 1 }
+            ];
+            let activeCategory = 'all';
+            let searchQuery = '';
+
+            // 3. RENDER MENU CARDS FUNCTION
+            function renderMenu() {
+                const $grid = $('#drinksGrid');
+                $grid.empty();
+
+                const filtered = drinksMenu.filter(drink => {
+                    const matchesCategory = activeCategory === 'all' || drink.category === activeCategory;
+                    const q = searchQuery.toLowerCase().trim();
+                    const matchesSearch = !q || 
+                        drink.name.toLowerCase().includes(q) || 
+                        drink.ingredients.toLowerCase().includes(q) ||
+                        drink.badge.toLowerCase().includes(q);
+                    return matchesCategory && matchesSearch;
+                });
+
+                if (filtered.length === 0) {
+                    $('#noDrinksFound').removeClass('hidden');
+                    return;
+                } else {
+                    $('#noDrinksFound').addClass('hidden');
+                }
+
+                filtered.forEach(drink => {
+                    const isMocktail = drink.category === 'mocktail';
+                    const isShooter = drink.category === 'shooter';
+                    const badgeStyle = isMocktail 
+                        ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30' 
+                        : isShooter 
+                            ? 'bg-rose-500/20 text-rose-300 border-rose-500/30'
+                            : 'bg-amber-500/20 text-amber-300 border-amber-500/30';
+
+                    const fallbackImg = `https://placehold.co/600x450/12141b/f59e0b?text=${encodeURIComponent(drink.name)}`;
+
+                    const cardHtml = `
+                        <article class="drink-card glass-panel rounded-3xl overflow-hidden flex flex-col justify-between">
+                            <div>
+                                <div class="relative h-52 overflow-hidden bg-obsidian">
+                                    <img src="${drink.image}" 
+                                         onerror="this.onerror=null;this.src='${fallbackImg}';" 
+                                         alt="${drink.name}" 
+                                         class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-carddark via-transparent to-black/30"></div>
+                                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-semibold border backdrop-blur-md ${badgeStyle}">
+                                        ${drink.badge}
+                                    </span>
+                                    <span class="absolute bottom-3 right-3 px-3 py-1 rounded-xl bg-obsidian/90 border border-amber-500/40 text-amber-400 font-cinzel font-bold text-sm">
+                                        Rs. ${drink.price}
+                                    </span>
+                                </div>
+
+                                <div class="p-5">
+                                    <h3 class="font-playfair text-xl font-bold text-white">${drink.name}</h3>
+                                    <p class="text-xs text-gray-400 mt-2 leading-relaxed line-clamp-3">
+                                        ${drink.ingredients}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="px-5 pb-5 pt-2">
+                                <button data-id="${drink.id}" class="add-to-cart-btn w-full py-3 rounded-xl bg-obsidian hover:bg-amber-500 text-amber-400 hover:text-obsidian border border-amber-500/40 font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>Add to Order</span>
+                                </button>
+                            </div>
+                        </article>
+                    `;
+                    $grid.append(cardHtml);
+                });
+            }
+
+            // 4. UPDATE CART UI (Drawer + Inline eSewa Checkout + Badge)
+            function updateCartUI() {
+                const $drawerList = $('#drawerCartItems');
+                const $inlineList = $('#inlineCartItems');
+                $drawerList.empty();
+                $inlineList.empty();
+
+                let totalItems = 0;
+                let subtotal = 0;
+
+                if (cart.length === 0) {
+                    const emptyHtml = `
+                        <div class="text-center py-10 text-gray-400">
+                            <i class="fa-solid fa-martini-glass-empty text-3xl text-gray-600 mb-2"></i>
+                            <p class="text-sm">Your table order is currently empty.</p>
+                            <p class="text-xs text-gray-500 mt-1">Select cocktails or mocktails from the menu above.</p>
+                        </div>
+                    `;
+                    $drawerList.html(emptyHtml);
+                    $inlineList.html(emptyHtml);
+                } else {
+                    cart.forEach(item => {
+                        const drink = drinksMenu.find(d => d.id === item.id);
+                        if (!drink) return;
+                        const lineTotal = drink.price * item.qty;
+                        totalItems += item.qty;
+                        subtotal += lineTotal;
+
+                        const rowHtml = `
+                            <div class="py-3.5 flex items-center justify-between gap-3">
+                                <div class="min-w-0 flex-1">
+                                    <h4 class="font-semibold text-white text-sm truncate">${drink.name}</h4>
+                                    <p class="text-xs text-gray-400">Rs. ${drink.price} &times; ${item.qty} = <span class="text-amber-400 font-semibold">Rs. ${lineTotal}</span></p>
+                                </div>
+                                <div class="flex items-center gap-2 bg-obsidian px-2 py-1 rounded-xl border border-gray-800">
+                                    <button data-id="${drink.id}" class="qty-dec w-7 h-7 rounded-lg text-gray-300 hover:bg-gray-800 hover:text-white flex items-center justify-center cursor-pointer">-</button>
+                                    <span class="text-xs font-bold text-white w-5 text-center">${item.qty}</span>
+                                    <button data-id="${drink.id}" class="qty-inc w-7 h-7 rounded-lg text-amber-400 hover:bg-amber-500/20 flex items-center justify-center cursor-pointer">+</button>
+                                </div>
+                            </div>
+                        `;
+                        $drawerList.append(rowHtml);
+                        $inlineList.append(rowHtml);
+                    });
+                }
+
+                $('#cartBadge').text(totalItems);
+                $('#drawerTotal').text(`Rs. ${subtotal.toLocaleString()}`);
+                $('#summarySubtotal').text(`Rs. ${subtotal.toLocaleString()}`);
+                $('#summaryTotal').text(`Rs. ${subtotal.toLocaleString()}`);
+                $('#qrPayAmount').text(`Rs. ${subtotal.toLocaleString()}`);
+            }
+
+            // 5. CART HELPER FUNCTIONS
+            function addToCart(drinkId) {
+                const existing = cart.find(item => item.id === drinkId);
+                if (existing) {
+                    existing.qty += 1;
+                } else {
+                    cart.push({ id: drinkId, qty: 1 });
+                }
+                updateCartUI();
+                const drink = drinksMenu.find(d => d.id === drinkId);
+                showToast(`Added "${drink.name}" to your order!`);
+            }
+
+            function changeQty(drinkId, delta) {
+                const idx = cart.findIndex(item => item.id === drinkId);
+                if (idx === -1) return;
+                cart[idx].qty += delta;
+                if (cart[idx].qty <= 0) {
+                    cart.splice(idx, 1);
+                }
+                updateCartUI();
+            }
+
+            // 6. TOAST HELPER
+            let toastTimer;
+            function showToast(msg) {
+                $('#toastMessage').text(msg);
+                const $toast = $('#toastNotification');
+                $toast.removeClass('opacity-0 translate-y-4').addClass('opacity-100 translate-y-0');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    $toast.removeClass('opacity-100 translate-y-0').addClass('opacity-0 translate-y-4');
+                }, 2600);
+            }
+
+            // 7. EVENT LISTENERS (jQuery)
+            // Dismiss Age Banner
+            $('#dismissAgeBanner').on('click', function () {
+                $('#ageBanner').slideUp(250);
+            });
+
+            // Mobile Menu Toggle
+            $('#mobileMenuBtn').on('click', function () {
+                $('#mobileMenu').slideToggle(250);
+            });
+            $('.mobile-nav-link').on('click', function () {
+                $('#mobileMenu').slideUp(200);
+            });
+
+            // Category Filter Tabs
+            $('#categoryFilters').on('click', '.filter-btn', function () {
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+                activeCategory = $(this).data('filter');
+                renderMenu();
+            });
+
+            // Live Menu Search
+            $('#menuSearchInput').on('input', function () {
+                searchQuery = $(this).val();
+                renderMenu();
+            });
+
+            $('#resetSearchBtn').on('click', function () {
+                searchQuery = '';
+                activeCategory = 'all';
+                $('#menuSearchInput').val('');
+                $('.filter-btn').removeClass('active').first().addClass('active');
+                renderMenu();
+            });
+
+            // Add Drink to Order (Delegated)
+            $(document).on('click', '.add-to-cart-btn', function () {
+                const id = Number($(this).data('id'));
+                addToCart(id);
+            });
+
+            // Quantity Increment / Decrement
+            $(document).on('click', '.qty-inc', function () {
+                changeQty(Number($(this).data('id')), 1);
+            });
+            $(document).on('click', '.qty-dec', function () {
+                changeQty(Number($(this).data('id')), -1);
+            });
+
+            // Clear Cart
+            $('#clearCartBtn').on('click', function () {
+                cart = [];
+                updateCartUI();
+                showToast('Table order cleared.');
+            });
+
+            // Table Selection Sync with eSewa Card
+            $('#tableNumberInput').on('change', function () {
+                $('#qrTableLabel').text($(this).val());
+            });
+
+            // Slide-over Cart Drawer Open/Close
+            function openDrawer() {
+                $('#cartDrawerOverlay').removeClass('hidden');
+                setTimeout(() => {
+                    $('#cartDrawerOverlay').removeClass('opacity-0');
+                    $('#cartDrawer').removeClass('translate-x-full');
+                }, 10);
+            }
+            function closeDrawer() {
+                $('#cartDrawerOverlay').addClass('opacity-0');
+                $('#cartDrawer').addClass('translate-x-full');
+                setTimeout(() => {
+                    $('#cartDrawerOverlay').addClass('hidden');
+                }, 300);
+            }
+            $('#openCartBtn').on('click', openDrawer);
+            $('#closeCartBtn, #cartDrawerOverlay, #proceedToEsewaBtn').on('click', closeDrawer);
+
+            // Interactive Mood Recommender Quiz
+            $('.mood-btn').on('click', function () {
+                $('.mood-btn').removeClass('border-amber-500 bg-amber-500/10');
+                $(this).addClass('border-amber-500 bg-amber-500/10');
+                const mood = $(this).data('mood');
+                const matches = drinksMenu.filter(d => d.mood === mood);
+                const pick = matches[Math.floor(Math.random() * matches.length)] || drinksMenu[0];
+
+                $('#recDrinkName').text(pick.name);
+                $('#recDrinkDesc').text(pick.ingredients);
+                $('#addRecToCartBtn').data('id', pick.id).text(`+ Add Rs. ${pick.price}`);
+            });
+
+            $('#addRecToCartBtn').on('click', function () {
+                addToCart(Number($(this).data('id')));
+            });
+
+            // Copy eSewa ID to Clipboard (iFrame-safe fallback using execCommand)
+            $('#copyEsewaBtn').on('click', function () {
+                const esewaId = '9742344217';
+                const $temp = $('<input>');
+                $('body').append($temp);
+                $temp.val(esewaId).select();
+                try {
+                    document.execCommand('copy');
+                    showToast('eSewa ID (9742344217) copied to clipboard!');
+                } catch (e) {
+                    showToast('eSewa ID: 9742344217');
+                }
+                $temp.remove();
+            });
+
+            // Simulate eSewa Payment Confirmation & Digital Receipt Modal
+            $('#confirmPaymentBtn').on('click', function () {
+                if (cart.length === 0) {
+                    showToast('Please add at least one drink before confirming payment.');
+                    return;
+                }
+                const totalText = $('#summaryTotal').text();
+                const tableSelected = $('#tableNumberInput').val();
+                const txnRef = 'ESW-' + Math.floor(100000 + Math.random() * 900000);
+                const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+                let itemsSummary = cart.map(item => {
+                    const d = drinksMenu.find(x => x.id === item.id);
+                    return `<div class="flex justify-between"><span>${item.qty}x ${d.name}</span><span>Rs. ${d.price * item.qty}</span></div>`;
+                }).join('');
+
+                $('#modalIconWrap').attr('class', 'w-16 h-16 rounded-2xl bg-esewa/20 text-esewa mx-auto flex items-center justify-center text-3xl')
+                    .html('<i class="fa-solid fa-circle-check"></i>');
+                $('#modalTitle').text('eSewa Payment Confirmed!');
+                $('#modalSubtitle').text('Drink and Fly Bar • Butwal-11, Devinagar');
+                $('#modalBody').html(`
+                    <div class="flex justify-between text-gray-400"><span>Transaction Ref:</span><span class="text-white font-mono">${txnRef}</span></div>
+                    <div class="flex justify-between text-gray-400"><span>Merchant eSewa ID:</span><span class="text-esewa font-semibold">9742344217</span></div>
+                    <div class="flex justify-between text-gray-400"><span>Table / Order:</span><span class="text-amber-400">${tableSelected}</span></div>
+                    <div class="flex justify-between text-gray-400"><span>Time:</span><span>${nowTime}</span></div>
+                    <div class="border-t border-gray-800 pt-2 mt-2 space-y-1">${itemsSummary}</div>
+                    <div class="border-t border-gray-800 pt-2 mt-2 flex justify-between font-bold text-sm text-white">
+                        <span>Paid Amount:</span><span class="text-esewa">${totalText}</span>
+                    </div>
+                `);
+                $('#customModal').removeClass('hidden').addClass('flex');
+            });
+
+            // Table Reservation Form Submission
+            $('#reservationForm').on('submit', function (e) {
+                e.preventDefault();
+                const name = $('#guestName').val().trim();
+                const phone = $('#guestPhone').val().trim();
+                const date = $('#resDate').val();
+                const time = $('#resTime').val();
+                const guests = $('#resGuests').val();
+                const notes = $('#resNotes').val().trim();
+
+                if (!name || !phone || !date) {
+                    showToast('Please fill in your Name, Phone Number, and Date.');
+                    return;
+                }
+
+                $('#modalIconWrap').attr('class', 'w-16 h-16 rounded-2xl bg-amber-500/20 text-amber-400 mx-auto flex items-center justify-center text-3xl')
+                    .html('<i class="fa-solid fa-champagne-glasses"></i>');
+                $('#modalTitle').text('Table Reserved!');
+                $('#modalSubtitle').text('We look forward to hosting you at Devinagar');
+                $('#modalBody').html(`
+                    <div class="flex justify-between"><span class="text-gray-400">Guest Name:</span><span class="text-white font-semibold">${name}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-400">Contact:</span><span class="text-white">${phone}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-400">Date &amp; Time:</span><span class="text-amber-400 font-semibold">${date} at ${time}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-400">Party Size:</span><span class="text-white">${guests}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-400">Location:</span><span class="text-white">Butwal-11, Devinagar</span></div>
+                    ${notes ? `<div class="pt-2 border-t border-gray-800 text-gray-400">Note: <span class="text-gray-200">${notes}</span></div>` : ''}
+                `);
+                $('#customModal').removeClass('hidden').addClass('flex');
+                this.reset();
+                setDefaultDate();
+            });
+
+            // Close Modal
+            $('#closeModalBtn').on('click', function () {
+                $('#customModal').removeClass('flex').addClass('hidden');
+            });
+
+            // Set Default Date to Today for Reservation Input
+            function setDefaultDate() {
+                const today = new Date().toISOString().split('T')[0];
+                $('#resDate').val(today).attr('min', today);
+            }
+
+            // Scroll Reveal Animation Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+
+            // Initialize Page State
+            setDefaultDate();
+            renderMenu();
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
